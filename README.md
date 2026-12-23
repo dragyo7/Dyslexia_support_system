@@ -61,6 +61,6 @@ requirements.txt    Python dependencies
 - Audio plays on the machine running the backend, so the app is meant for local, single-user use.
 - `script.js` and `styles.css` are empty; all frontend code lives inside `index.html`.
 
-## Author
+## Credits
 
-Built by [Abhyudaya Aware](https://github.com/dragyo7) as an early accessibility prototype.
+Original project by [yugakale04](https://github.com/yugakale04/Dyslexia_support_system). This is a fork kept by [Abhyudaya Aware](https://github.com/dragyo7), who wrote this README.
